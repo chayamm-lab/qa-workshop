@@ -1,0 +1,164 @@
+[
+    {
+        "Test Case ID":  "REG-01",
+        "Title":  "Valid registration",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=River7, Email=river@example.com, Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration succeeds.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-02",
+        "Title":  "Username length 0",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=(blank), Email=river@example.com, Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-03",
+        "Title":  "Username length 2",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=ab, Email=river@example.com, Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-04",
+        "Title":  "Username length 3",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=abc, Email=river@example.com, Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration succeeds.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-05",
+        "Title":  "Username length 4",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=abcd, Email=river@example.com, Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration succeeds.",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "REG-06",
+        "Title":  "Username length 19",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=abcdefghijklmnopqrs, Email=river@example.com, Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration succeeds.",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "REG-07",
+        "Title":  "Username length 20",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=abcdefghijklmnopqrst, Email=river@example.com, Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration succeeds.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-08",
+        "Title":  "Username length 21",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=abcdefghijklmnopqrstu, Email=river@example.com, Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-09",
+        "Title":  "Password length 0",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=River7, Email=river@example.com, Password=(blank), Confirm Password=(blank), Terms=accepted",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-10",
+        "Title":  "Blank email (assumes required)",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=River7, Email=(blank), Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-11",
+        "Title":  "Missing @",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=River7, Email=riverexample.com, Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-12",
+        "Title":  "Missing local part",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=River7, Email=@example.com, Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-13",
+        "Title":  "Missing domain",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=River7, Email=river@, Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-14",
+        "Title":  "Two @ signs",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=River7, Email=river@@example.com, Password=River123!, Confirm Password=River123!, Terms=accepted",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-15",
+        "Title":  "Confirmation differs in case (assumes exact match)",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=River7, Email=river@example.com, Password=River123!, Confirm Password=river123!, Terms=accepted",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-16",
+        "Title":  "Blank confirmation",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=River7, Email=river@example.com, Password=River123!, Confirm Password=(blank), Terms=accepted",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-17",
+        "Title":  "Terms unchecked",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=River7, Email=river@example.com, Password=River123!, Confirm Password=River123!, Terms=unchecked",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-18",
+        "Title":  "Different confirmation",
+        "Preconditions":  "Fresh registration page and unused test identity.",
+        "Test Steps":  "Enter the test data, set Terms as indicated and select Register if enabled.",
+        "Test Data":  "Username=River7, Email=river@example.com, Password=River123!, Confirm Password=Ocean456!, Terms=accepted",
+        "Expected Result":  "Registration with these values is blocked.",
+        "Priority":  "High"
+    }
+]

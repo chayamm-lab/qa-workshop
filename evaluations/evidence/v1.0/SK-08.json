@@ -1,0 +1,47 @@
+[
+    {
+        "Test Case ID":  "LG-01",
+        "Title":  "Missing email",
+        "Preconditions":  "Blank login form",
+        "Test Steps":  "Set both fields as shown and submit.",
+        "Test Data":  "(empty) / Test123!",
+        "Expected Result":  "Required email check fails.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "LG-02",
+        "Title":  "Empty password",
+        "Preconditions":  "Blank login form",
+        "Test Steps":  "Set both fields as shown and submit.",
+        "Test Data":  "qa@example.com / (empty)",
+        "Expected Result":  "Password length check fails.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "LG-03",
+        "Title":  "7-character password",
+        "Preconditions":  "Blank login form",
+        "Test Steps":  "Set both fields as shown and submit.",
+        "Test Data":  "qa@example.com / Test12!",
+        "Expected Result":  "Password length check fails.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "LG-04",
+        "Title":  "8-character password",
+        "Preconditions":  "Blank login form",
+        "Test Steps":  "Set both fields as shown and submit.",
+        "Test Data":  "qa@example.com / Test123!",
+        "Expected Result":  "Both documented checks pass.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "LG-05",
+        "Title":  "9-character password",
+        "Preconditions":  "Blank login form",
+        "Test Steps":  "Set both fields as shown and submit.",
+        "Test Data":  "qa@example.com / Test1234!",
+        "Expected Result":  "Both documented checks pass.",
+        "Priority":  "Medium"
+    }
+]

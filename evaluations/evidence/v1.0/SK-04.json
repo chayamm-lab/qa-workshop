@@ -1,0 +1,101 @@
+[
+    {
+        "Test Case ID":  "EM-01",
+        "Title":  "Standard address",
+        "Preconditions":  "Start with an empty email field and valid values in other fields.",
+        "Test Steps":  "Enter the test data and trigger field validation.",
+        "Test Data":  "alex@example.com",
+        "Expected Result":  "Accept the email format.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "EM-02",
+        "Title":  "Plus tag",
+        "Preconditions":  "Start with an empty email field and valid values in other fields.",
+        "Test Steps":  "Enter the test data and trigger field validation.",
+        "Test Data":  "alex+news@example.com",
+        "Expected Result":  "Accept the email format.",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "EM-03",
+        "Title":  "Subdomain",
+        "Preconditions":  "Start with an empty email field and valid values in other fields.",
+        "Test Steps":  "Enter the test data and trigger field validation.",
+        "Test Data":  "alex@mail.example.com",
+        "Expected Result":  "Accept the email format.",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "EM-04",
+        "Title":  "Missing @",
+        "Preconditions":  "Start with an empty email field and valid values in other fields.",
+        "Test Steps":  "Enter the test data and trigger field validation.",
+        "Test Data":  "alexexample.com",
+        "Expected Result":  "Reject the email format.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "EM-05",
+        "Title":  "Multiple @ signs",
+        "Preconditions":  "Start with an empty email field and valid values in other fields.",
+        "Test Steps":  "Enter the test data and trigger field validation.",
+        "Test Data":  "alex@@example.com",
+        "Expected Result":  "Reject the email format.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "EM-06",
+        "Title":  "Missing local part",
+        "Preconditions":  "Start with an empty email field and valid values in other fields.",
+        "Test Steps":  "Enter the test data and trigger field validation.",
+        "Test Data":  "@example.com",
+        "Expected Result":  "Reject the email format.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "EM-07",
+        "Title":  "Missing domain",
+        "Preconditions":  "Start with an empty email field and valid values in other fields.",
+        "Test Steps":  "Enter the test data and trigger field validation.",
+        "Test Data":  "alex@",
+        "Expected Result":  "Reject the email format.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "EM-08",
+        "Title":  "Space in local part",
+        "Preconditions":  "Start with an empty email field and valid values in other fields.",
+        "Test Steps":  "Enter the test data and trigger field validation.",
+        "Test Data":  "al ex@example.com",
+        "Expected Result":  "Reject the email format.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "EM-09",
+        "Title":  "Consecutive dots in local part",
+        "Preconditions":  "Start with an empty email field and valid values in other fields.",
+        "Test Steps":  "Enter the test data and trigger field validation.",
+        "Test Data":  "al..ex@example.com",
+        "Expected Result":  "Reject the email format.",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "EM-10",
+        "Title":  "Empty domain label",
+        "Preconditions":  "Start with an empty email field and valid values in other fields.",
+        "Test Steps":  "Enter the test data and trigger field validation.",
+        "Test Data":  "alex@example..com",
+        "Expected Result":  "Reject the email format.",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "EM-11",
+        "Title":  "Leading hyphen in domain label",
+        "Preconditions":  "Start with an empty email field and valid values in other fields.",
+        "Test Steps":  "Enter the test data and trigger field validation.",
+        "Test Data":  "alex@-example.com",
+        "Expected Result":  "Reject the email format.",
+        "Priority":  "Medium"
+    }
+]

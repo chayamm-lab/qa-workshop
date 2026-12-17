@@ -1,0 +1,20 @@
+[
+    {
+        "Test Case ID": "TC-001",
+        "Title": "Valid login",
+        "Preconditions": "Registered user exists",
+        "Test Steps": "Enter valid credentials and submit",
+        "Test Data": "user@example.com",
+        "Expected Result": "Login succeeds",
+        "Priority": "High"
+    },
+    {
+        "Test Case ID": "TC-002",
+        "Title": "Invalid password",
+        "Preconditions": "Registered user exists",
+        "Test Steps": "Enter incorrect password and submit",
+        "Test Data": "Wrong123",
+        "Expected Result": "Login fails",
+        "Priority": "High"
+    }
+]

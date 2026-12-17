@@ -1,0 +1,47 @@
+[
+    {
+        "Test Case ID":  "PWD-1",
+        "Title":  "Single character",
+        "Preconditions":  "Fresh password field with all other inputs valid.",
+        "Test Steps":  "Enter the test data and trigger validation.",
+        "Test Data":  "A",
+        "Expected Result":  "Fails the minimum length check.",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "PWD-7",
+        "Title":  "7 characters",
+        "Preconditions":  "Fresh password field with all other inputs valid.",
+        "Test Steps":  "Enter the test data and trigger validation.",
+        "Test Data":  "A7!bCde",
+        "Expected Result":  "Fails the minimum length check.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "PWD-8",
+        "Title":  "8 characters",
+        "Preconditions":  "Fresh password field with all other inputs valid.",
+        "Test Steps":  "Enter the test data and trigger validation.",
+        "Test Data":  "A7!bCdef",
+        "Expected Result":  "Passes the minimum length check.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "PWD-9",
+        "Title":  "9 characters",
+        "Preconditions":  "Fresh password field with all other inputs valid.",
+        "Test Steps":  "Enter the test data and trigger validation.",
+        "Test Data":  "A7!bCdefG",
+        "Expected Result":  "Passes the minimum length check.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "PWD-12",
+        "Title":  "12 characters",
+        "Preconditions":  "Fresh password field with all other inputs valid.",
+        "Test Steps":  "Enter the test data and trigger validation.",
+        "Test Data":  "A7!bCdefGhij",
+        "Expected Result":  "Passes the minimum length check.",
+        "Priority":  "Medium"
+    }
+]

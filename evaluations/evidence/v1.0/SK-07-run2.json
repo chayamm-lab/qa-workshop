@@ -1,0 +1,101 @@
+[
+    {
+        "Test Case ID":  "BA-01",
+        "Title":  "3 digits",
+        "Preconditions":  "Field is empty",
+        "Test Steps":  "Enter the value and trigger validation",
+        "Test Data":  "123",
+        "Expected Result":  "Reject",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "BA-02",
+        "Title":  "4 digits",
+        "Preconditions":  "Field is empty",
+        "Test Steps":  "Enter the value and trigger validation",
+        "Test Data":  "1234",
+        "Expected Result":  "Accept",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "BA-03",
+        "Title":  "5 digits",
+        "Preconditions":  "Field is empty",
+        "Test Steps":  "Enter the value and trigger validation",
+        "Test Data":  "12345",
+        "Expected Result":  "Accept",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "BA-04",
+        "Title":  "19 digits",
+        "Preconditions":  "Field is empty",
+        "Test Steps":  "Enter the value and trigger validation",
+        "Test Data":  "1234567890123456789",
+        "Expected Result":  "Accept",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "BA-05",
+        "Title":  "20 digits",
+        "Preconditions":  "Field is empty",
+        "Test Steps":  "Enter the value and trigger validation",
+        "Test Data":  "12345678901234567890",
+        "Expected Result":  "Accept",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "BA-06",
+        "Title":  "21 digits",
+        "Preconditions":  "Field is empty",
+        "Test Steps":  "Enter the value and trigger validation",
+        "Test Data":  "123456789012345678901",
+        "Expected Result":  "Reject",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "BA-07",
+        "Title":  "Embedded letter",
+        "Preconditions":  "Field is empty",
+        "Test Steps":  "Enter the value and trigger validation",
+        "Test Data":  "12A34",
+        "Expected Result":  "Reject",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "BA-08",
+        "Title":  "Embedded symbol",
+        "Preconditions":  "Field is empty",
+        "Test Steps":  "Enter the value and trigger validation",
+        "Test Data":  "12#34",
+        "Expected Result":  "Reject",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "BA-09",
+        "Title":  "Embedded space",
+        "Preconditions":  "Field is empty",
+        "Test Steps":  "Enter the value and trigger validation",
+        "Test Data":  "12 34",
+        "Expected Result":  "Reject",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "BA-10",
+        "Title":  "Leading zero",
+        "Preconditions":  "Field is empty",
+        "Test Steps":  "Enter the value and trigger validation",
+        "Test Data":  "0123",
+        "Expected Result":  "Accept",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "BA-11",
+        "Title":  "Letters only",
+        "Preconditions":  "Field is empty",
+        "Test Steps":  "Enter the value and trigger validation",
+        "Test Data":  "abcd",
+        "Expected Result":  "Reject",
+        "Priority":  "High"
+    }
+]

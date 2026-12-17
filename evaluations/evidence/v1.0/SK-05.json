@@ -1,0 +1,182 @@
+[
+  {
+    "Test Case ID": "REG-01",
+    "Title": "Username (2)",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "ab",
+    "Expected Result": "Reject username",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-02",
+    "Title": "Username (3)",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "abc",
+    "Expected Result": "Pass username length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-03",
+    "Title": "Username (4)",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "abcd",
+    "Expected Result": "Pass username length",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-04",
+    "Title": "Username (19)",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "abcdefghijklmnopqrs",
+    "Expected Result": "Pass username length",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-05",
+    "Title": "Username (20)",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "abcdefghijklmnopqrst",
+    "Expected Result": "Pass username length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-06",
+    "Title": "Username (21)",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "abcdefghijklmnopqrstu",
+    "Expected Result": "Reject username",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-07",
+    "Title": "Valid email",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "qa@example.com",
+    "Expected Result": "Pass email format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-08",
+    "Title": "Missing @",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "qa.example.com",
+    "Expected Result": "Reject email",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-09",
+    "Title": "Missing local part",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "@example.com",
+    "Expected Result": "Reject email",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-10",
+    "Title": "Missing domain",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "qa@",
+    "Expected Result": "Reject email",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-11",
+    "Title": "Password (7)",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "Ab1!cde",
+    "Expected Result": "Reject, below minimum",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-12",
+    "Title": "Password (8)",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "Ab1!cdef",
+    "Expected Result": "Reject, below minimum",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-13",
+    "Title": "Password (9)",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "Ab1!cdefg",
+    "Expected Result": "Reject, violates both limits",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-14",
+    "Title": "Password (11)",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "Ab1!cdefghi",
+    "Expected Result": "Reject, violates both limits",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-15",
+    "Title": "Password (12)",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "Ab1!cdefghij",
+    "Expected Result": "Reject, above maximum",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-16",
+    "Title": "Password (13)",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "Ab1!cdefghijk",
+    "Expected Result": "Reject, above maximum",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-17",
+    "Title": "Matching confirmation",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "Ab1!cdef",
+    "Expected Result": "Pass match check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-18",
+    "Title": "Mismatched confirmation",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "Ab1!cdeg",
+    "Expected Result": "Reject confirmation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-19",
+    "Title": "Accept terms",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "Checked",
+    "Expected Result": "Pass terms check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-20",
+    "Title": "Decline terms",
+    "Preconditions": "Fresh form",
+    "Test Steps": "Enter and submit",
+    "Test Data": "Unchecked",
+    "Expected Result": "Block registration for missing consent",
+    "Priority": "High"
+  }
+]
