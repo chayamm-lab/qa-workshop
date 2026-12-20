@@ -1,0 +1,110 @@
+[
+  {
+    "Test Case ID": "PW-1",
+    "Title": "7 characters",
+    "Preconditions": "Empty password field",
+    "Test Steps": "Enter value and trigger validation",
+    "Test Data": "Abcdef1",
+    "Expected Result": "Reject",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-2",
+    "Title": "8 characters",
+    "Preconditions": "Empty password field",
+    "Test Steps": "Enter value and trigger validation",
+    "Test Data": "Abcdefg1",
+    "Expected Result": "Accept",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-3",
+    "Title": "9 characters",
+    "Preconditions": "Empty password field",
+    "Test Steps": "Enter value and trigger validation",
+    "Test Data": "Abcdefgh1",
+    "Expected Result": "Accept",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "PW-4",
+    "Title": "15 characters",
+    "Preconditions": "Empty password field",
+    "Test Steps": "Enter value and trigger validation",
+    "Test Data": "Abcdefghijklmn1",
+    "Expected Result": "Accept",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "PW-5",
+    "Title": "16 characters",
+    "Preconditions": "Empty password field",
+    "Test Steps": "Enter value and trigger validation",
+    "Test Data": "Abcdefghijklmno1",
+    "Expected Result": "Accept",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-6",
+    "Title": "17 characters",
+    "Preconditions": "Empty password field",
+    "Test Steps": "Enter value and trigger validation",
+    "Test Data": "Abcdefghijklmnop1",
+    "Expected Result": "Reject",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-7",
+    "Title": "Missing uppercase",
+    "Preconditions": "Empty password field",
+    "Test Steps": "Enter value and trigger validation",
+    "Test Data": "abcdefg1",
+    "Expected Result": "Reject",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-8",
+    "Title": "Missing digit",
+    "Preconditions": "Empty password field",
+    "Test Steps": "Enter value and trigger validation",
+    "Test Data": "Abcdefgh",
+    "Expected Result": "Reject",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-9",
+    "Title": "Missing both",
+    "Preconditions": "Empty password field",
+    "Test Steps": "Enter value and trigger validation",
+    "Test Data": "abcdefgh",
+    "Expected Result": "Reject",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "PW-10",
+    "Title": "Only uppercase at end",
+    "Preconditions": "Empty password field",
+    "Test Steps": "Enter value and trigger validation",
+    "Test Data": "1234567A",
+    "Expected Result": "Accept",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "PW-11",
+    "Title": "No lowercase",
+    "Preconditions": "Empty password field",
+    "Test Steps": "Enter value and trigger validation",
+    "Test Data": "ABCDEFG1",
+    "Expected Result": "Accept",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "PW-12",
+    "Title": "Multiple uppercase letters and digits",
+    "Preconditions": "Empty password field",
+    "Test Steps": "Enter value and trigger validation",
+    "Test Data": "ABcd1234",
+    "Expected Result": "Accept",
+    "Priority": "Medium"
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "Test Case ID": "R1",
+    "Title": "Username length 2",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Username = ab",
+    "Expected Result": "Username fails length check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R2",
+    "Title": "Username length 3",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Username = abc",
+    "Expected Result": "Username passes length check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R3",
+    "Title": "Username length 4",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Username = abcd",
+    "Expected Result": "Username passes length check",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "R4",
+    "Title": "Username length 19",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Username = abcdefghijklmnopqrs",
+    "Expected Result": "Username passes length check",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "R5",
+    "Title": "Username length 20",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Username = abcdefghijklmnopqrst",
+    "Expected Result": "Username passes length check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R6",
+    "Title": "Username length 21",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Username = abcdefghijklmnopqrstu",
+    "Expected Result": "Username fails length check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R7",
+    "Title": "Email format",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Email = qa@example.com",
+    "Expected Result": "Email passes format check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R8",
+    "Title": "Email format",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Email = qa.example.com",
+    "Expected Result": "Email fails format check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R9",
+    "Title": "Email format",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Email = @example.com",
+    "Expected Result": "Email fails format check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R10",
+    "Title": "Email format",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Email = qa@",
+    "Expected Result": "Email fails format check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R11",
+    "Title": "Password length 7",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Both passwords = Abcd123",
+    "Expected Result": "Reject registration. Fails minimum",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R12",
+    "Title": "Password length 8",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Both passwords = Abcd123!",
+    "Expected Result": "Reject registration. Fails minimum",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R13",
+    "Title": "Password length 9",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Both passwords = Abcd123!X",
+    "Expected Result": "Reject registration. Fails both limits",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R14",
+    "Title": "Password length 11",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Both passwords = Abcd123!Xyz",
+    "Expected Result": "Reject registration. Fails both limits",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R15",
+    "Title": "Password length 12",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Both passwords = Abcd123!Xyz4",
+    "Expected Result": "Reject registration. Fails maximum",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R16",
+    "Title": "Password length 13",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Both passwords = Abcd123!Xyz45",
+    "Expected Result": "Reject registration. Fails maximum",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R17",
+    "Title": "Matching confirmation",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Confirm = Abcd123!",
+    "Expected Result": "Match check passes",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R18",
+    "Title": "Different confirmation",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Confirm = Abcd124!",
+    "Expected Result": "Match check fails",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R19",
+    "Title": "Terms consent",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Terms = Checked",
+    "Expected Result": "Consent check passes",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R20",
+    "Title": "Terms consent",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Terms = Unchecked",
+    "Expected Result": "Consent check fails",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "R21",
+    "Title": "Successful registration",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Enter abc, qa@example.com and Abcd123! in both password fields. Accept terms. Apply indicated change and submit.",
+    "Test Data": "Password satisfying both limits, matching confirmation",
+    "Expected Result": "Blocked. No password satisfies both limits.",
+    "Priority": "High"
+  }
+]
