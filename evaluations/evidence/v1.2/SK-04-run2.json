@@ -1,0 +1,92 @@
+[
+  {
+    "Test Case ID": "EM-01",
+    "Title": "Standard address",
+    "Preconditions": "Fresh form with editable email field and other inputs valid.",
+    "Test Steps": "Replace the field value with the test data and trigger validation.",
+    "Test Data": "alex@example.com",
+    "Expected Result": "Pass format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-02",
+    "Title": "Dotted name",
+    "Preconditions": "Fresh form with editable email field and other inputs valid.",
+    "Test Steps": "Replace the field value with the test data and trigger validation.",
+    "Test Data": "alex.lee@example.com",
+    "Expected Result": "Pass format validation",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "EM-03",
+    "Title": "Subdomain",
+    "Preconditions": "Fresh form with editable email field and other inputs valid.",
+    "Test Steps": "Replace the field value with the test data and trigger validation.",
+    "Test Data": "alex@mail.example.com",
+    "Expected Result": "Pass format validation",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "EM-04",
+    "Title": "Missing @",
+    "Preconditions": "Fresh form with editable email field and other inputs valid.",
+    "Test Steps": "Replace the field value with the test data and trigger validation.",
+    "Test Data": "alexexample.com",
+    "Expected Result": "Fail format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-05",
+    "Title": "Multiple @ signs",
+    "Preconditions": "Fresh form with editable email field and other inputs valid.",
+    "Test Steps": "Replace the field value with the test data and trigger validation.",
+    "Test Data": "alex@@example.com",
+    "Expected Result": "Fail format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-06",
+    "Title": "Missing local part",
+    "Preconditions": "Fresh form with editable email field and other inputs valid.",
+    "Test Steps": "Replace the field value with the test data and trigger validation.",
+    "Test Data": "@example.com",
+    "Expected Result": "Fail format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-07",
+    "Title": "Missing domain",
+    "Preconditions": "Fresh form with editable email field and other inputs valid.",
+    "Test Steps": "Replace the field value with the test data and trigger validation.",
+    "Test Data": "alex@",
+    "Expected Result": "Fail format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-08",
+    "Title": "Space in domain",
+    "Preconditions": "Fresh form with editable email field and other inputs valid.",
+    "Test Steps": "Replace the field value with the test data and trigger validation.",
+    "Test Data": "alex@exa mple.com",
+    "Expected Result": "Fail format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-09",
+    "Title": "Empty domain label",
+    "Preconditions": "Fresh form with editable email field and other inputs valid.",
+    "Test Steps": "Replace the field value with the test data and trigger validation.",
+    "Test Data": "alex@example..com",
+    "Expected Result": "Fail format validation",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "EM-10",
+    "Title": "Empty field",
+    "Preconditions": "Fresh form with editable email field and other inputs valid.",
+    "Test Steps": "Clear the field and trigger validation.",
+    "Test Data": "Leave blank",
+    "Expected Result": "Pending clarification of required status",
+    "Priority": "Medium"
+  }
+]

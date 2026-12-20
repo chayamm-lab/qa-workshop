@@ -1,0 +1,227 @@
+[
+  {
+    "Test Case ID": "REG-01",
+    "Title": "Username length 2",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Replace Username. Submit the form.",
+    "Test Data": "ab",
+    "Expected Result": "Fails length check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-02",
+    "Title": "Username length 3",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Replace Username. Submit the form.",
+    "Test Data": "abc",
+    "Expected Result": "Passes length check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-03",
+    "Title": "Username length 4",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Replace Username. Submit the form.",
+    "Test Data": "abcd",
+    "Expected Result": "Passes length check.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-04",
+    "Title": "Username length 19",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Replace Username. Submit the form.",
+    "Test Data": "abcdefghijklmnopqrs",
+    "Expected Result": "Passes length check.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-05",
+    "Title": "Username length 20",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Replace Username. Submit the form.",
+    "Test Data": "abcdefghijklmnopqrst",
+    "Expected Result": "Passes length check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-06",
+    "Title": "Username length 21",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Replace Username. Submit the form.",
+    "Test Data": "abcdefghijklmnopqrstu",
+    "Expected Result": "Fails length check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-07",
+    "Title": "Standard email",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Set Email. Submit the form.",
+    "Test Data": "qa@example.com",
+    "Expected Result": "Passes format check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-08",
+    "Title": "Missing @",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Set Email. Submit the form.",
+    "Test Data": "qa.example.com",
+    "Expected Result": "Fails format check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-09",
+    "Title": "Missing local part",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Set Email. Submit the form.",
+    "Test Data": "@example.com",
+    "Expected Result": "Fails format check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-10",
+    "Title": "Missing domain",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Set Email. Submit the form.",
+    "Test Data": "qa@",
+    "Expected Result": "Fails format check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-11",
+    "Title": "Password length 7",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Set both password fields. Submit the form.",
+    "Test Data": "Abc1!xy",
+    "Expected Result": "Rejected. Below minimum.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-12",
+    "Title": "Password length 8",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Set both password fields. Submit the form.",
+    "Test Data": "Abc1!xyz",
+    "Expected Result": "Rejected. Below minimum.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-13",
+    "Title": "Password length 9",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Set both password fields. Submit the form.",
+    "Test Data": "Abc1!xyz2",
+    "Expected Result": "Rejected. Below minimum and above maximum.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-14",
+    "Title": "Password length 11",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Set both password fields. Submit the form.",
+    "Test Data": "Abc1!xyz234",
+    "Expected Result": "Rejected. Below minimum and above maximum.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-15",
+    "Title": "Password length 12",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Set both password fields. Submit the form.",
+    "Test Data": "Abc1!xyz2345",
+    "Expected Result": "Rejected. Above maximum.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-16",
+    "Title": "Password length 13",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Set both password fields. Submit the form.",
+    "Test Data": "Abc1!xyz23456",
+    "Expected Result": "Rejected. Above maximum.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-17",
+    "Title": "Matching passwords",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Keep both passwords. Submit the form.",
+    "Test Data": "Abcdef1234!X twice",
+    "Expected Result": "Passes match check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-18",
+    "Title": "Different passwords",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Replace Confirm Password. Submit the form.",
+    "Test Data": "Abcdef1234!Y",
+    "Expected Result": "Fails match check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-19",
+    "Title": "Terms accepted",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Keep Terms checked. Submit the form.",
+    "Test Data": "Checked",
+    "Expected Result": "Passes Terms check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-20",
+    "Title": "Terms declined",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Uncheck Terms. Submit the form.",
+    "Test Data": "Unchecked",
+    "Expected Result": "Terms block registration.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-21",
+    "Title": "Blank Username",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Clear Username. Submit the form.",
+    "Test Data": "Empty",
+    "Expected Result": "Required status pending clarification.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-22",
+    "Title": "Blank Email",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Clear Email. Submit the form.",
+    "Test Data": "Empty",
+    "Expected Result": "Required status pending clarification.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-23",
+    "Title": "Blank Password",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Clear Password. Submit the form.",
+    "Test Data": "Empty",
+    "Expected Result": "Required status pending clarification.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-24",
+    "Title": "Blank Confirm Password",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Clear Confirm Password. Submit the form.",
+    "Test Data": "Empty",
+    "Expected Result": "Required status pending clarification.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-25",
+    "Title": "Successful registration",
+    "Preconditions": "Fresh registration form with user01, qa@example.com, Abcdef1234!X in both password fields and Terms accepted. Assess only the stated rule.",
+    "Test Steps": "Enter a compliant matching password pair. Submit the form.",
+    "Test Data": "Pending corrected limits",
+    "Expected Result": "Blocked until password limits are clarified.",
+    "Priority": "High"
+  }
+]

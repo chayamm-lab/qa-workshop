@@ -1,0 +1,56 @@
+[
+  {
+    "Test Case ID": "LG-01",
+    "Title": "Missing email",
+    "Preconditions": "Login page open, fields cleared",
+    "Test Steps": "Set both fields as listed and attempt to submit.",
+    "Test Data": "Email: Empty, Password: Test123!",
+    "Expected Result": "Fails the required email check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "LG-02",
+    "Title": "7-character password",
+    "Preconditions": "Login page open, fields cleared",
+    "Test Steps": "Set both fields as listed and attempt to submit.",
+    "Test Data": "Email: qa@example.com, Password: Test123",
+    "Expected Result": "Fails the minimum length check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "LG-03",
+    "Title": "8-character password",
+    "Preconditions": "Login page open, fields cleared",
+    "Test Steps": "Set both fields as listed and attempt to submit.",
+    "Test Data": "Email: qa@example.com, Password: Test123!",
+    "Expected Result": "Passes both documented checks.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "LG-04",
+    "Title": "9-character password",
+    "Preconditions": "Login page open, fields cleared",
+    "Test Steps": "Set both fields as listed and attempt to submit.",
+    "Test Data": "Email: qa@example.com, Password: Test123!x",
+    "Expected Result": "Passes both documented checks.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "LG-05",
+    "Title": "Empty password",
+    "Preconditions": "Login page open, fields cleared",
+    "Test Steps": "Set both fields as listed and attempt to submit.",
+    "Test Data": "Email: qa@example.com, Password: Empty",
+    "Expected Result": "Pending clarification on whether a password is required.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "LG-06",
+    "Title": "Spaces-only email",
+    "Preconditions": "Login page open, fields cleared",
+    "Test Steps": "Set both fields as listed and attempt to submit.",
+    "Test Data": "Email: 3 spaces, Password: Test123!",
+    "Expected Result": "Pending clarification on whitespace handling.",
+    "Priority": "Medium"
+  }
+]

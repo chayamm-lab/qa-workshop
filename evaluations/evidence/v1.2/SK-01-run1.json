@@ -1,0 +1,209 @@
+[
+  {
+    "Test Case ID": "REG-01",
+    "Title": "Valid registration",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "No changes",
+    "Expected Result": "Registration succeeds",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-02",
+    "Title": "Username length 2",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Username = ab",
+    "Expected Result": "Registration blocked by Username length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-03",
+    "Title": "Username length 3",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Username = abc",
+    "Expected Result": "Registration succeeds",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-04",
+    "Title": "Username length 4",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Username = abcd",
+    "Expected Result": "Registration succeeds",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-05",
+    "Title": "Username length 19",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Username = abcdefghijklmnopqrs",
+    "Expected Result": "Registration succeeds",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-06",
+    "Title": "Username length 20",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Username = abcdefghijklmnopqrst",
+    "Expected Result": "Registration succeeds",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-07",
+    "Title": "Username length 21",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Username = abcdefghijklmnopqrstu",
+    "Expected Result": "Registration blocked by Username length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-08",
+    "Title": "Password length 7",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Both password fields = Ab1!234",
+    "Expected Result": "Registration blocked by Password length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-09",
+    "Title": "Password length 8",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Both password fields = Ab1!2345",
+    "Expected Result": "Registration succeeds",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-10",
+    "Title": "Password length 9",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Both password fields = Ab1!23456",
+    "Expected Result": "Registration succeeds",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-11",
+    "Title": "Password length 19",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Both password fields = Ab1!234567890123456",
+    "Expected Result": "Registration succeeds",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-12",
+    "Title": "Password length 20",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Both password fields = Ab1!2345678901234567",
+    "Expected Result": "Registration succeeds",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-13",
+    "Title": "Password length 21",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Both password fields = Ab1!23456789012345678",
+    "Expected Result": "Registration blocked by Password length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-14",
+    "Title": "Missing @",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Email = alice.example.com",
+    "Expected Result": "Registration blocked by email format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-15",
+    "Title": "Missing local part",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Email = @example.com",
+    "Expected Result": "Registration blocked by email format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-16",
+    "Title": "Missing domain",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Email = alice@",
+    "Expected Result": "Registration blocked by email format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-17",
+    "Title": "Embedded space",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Email = ali ce@example.com",
+    "Expected Result": "Registration blocked by email format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-18",
+    "Title": "Confirmation differs",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Confirm Password = Abc12346!",
+    "Expected Result": "Registration blocked by mismatch",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-19",
+    "Title": "Terms declined",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Uncheck terms",
+    "Expected Result": "Registration blocked by missing acceptance",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-20",
+    "Title": "Empty Username",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Clear Username",
+    "Expected Result": "Pending clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-21",
+    "Title": "Empty Email",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Clear Email",
+    "Expected Result": "Pending clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-22",
+    "Title": "Empty Password",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Clear Password",
+    "Expected Result": "Pending clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-23",
+    "Title": "Empty Confirm Password",
+    "Preconditions": "Fresh registration form and unused test identities.",
+    "Test Steps": "Enter alice7, alice7@example.com and Abc12345! in both password fields. Accept terms. Apply listed changes and submit.",
+    "Test Data": "Clear Confirm Password",
+    "Expected Result": "Pending clarification",
+    "Priority": "Medium"
+  }
+]

@@ -1,0 +1,56 @@
+[
+    {
+        "Test Case ID":  "PW-1",
+        "Title":  "1 character(s)",
+        "Preconditions":  "Fresh form, other fields valid",
+        "Test Steps":  "Enter the test data and trigger validation.",
+        "Test Data":  "Q",
+        "Expected Result":  "Fails minimum length check.",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "PW-7",
+        "Title":  "7 character(s)",
+        "Preconditions":  "Fresh form, other fields valid",
+        "Test Steps":  "Enter the test data and trigger validation.",
+        "Test Data":  "Qa7!xyz",
+        "Expected Result":  "Fails minimum length check.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "PW-8",
+        "Title":  "8 character(s)",
+        "Preconditions":  "Fresh form, other fields valid",
+        "Test Steps":  "Enter the test data and trigger validation.",
+        "Test Data":  "Qa7!xyz2",
+        "Expected Result":  "Passes minimum length check.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "PW-9",
+        "Title":  "9 character(s)",
+        "Preconditions":  "Fresh form, other fields valid",
+        "Test Steps":  "Enter the test data and trigger validation.",
+        "Test Data":  "Qa7!xyz2Z",
+        "Expected Result":  "Passes minimum length check.",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "PW-16",
+        "Title":  "16 character(s)",
+        "Preconditions":  "Fresh form, other fields valid",
+        "Test Steps":  "Enter the test data and trigger validation.",
+        "Test Data":  "Qa7!xyz2Zp4#rT56",
+        "Expected Result":  "Passes minimum length check.",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "PW-0",
+        "Title":  "0 character(s)",
+        "Preconditions":  "Fresh form, other fields valid",
+        "Test Steps":  "Leave blank and trigger validation.",
+        "Test Data":  "Empty (0 characters)",
+        "Expected Result":  "Pending clarification of required status.",
+        "Priority":  "Medium"
+    }
+]
