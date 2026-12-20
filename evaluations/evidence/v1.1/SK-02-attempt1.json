@@ -1,0 +1,137 @@
+[
+  {
+    "Test Case ID": "REG-1",
+    "Title": "Valid registration",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Baseline",
+    "Expected Result": "Registration succeeds",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-2",
+    "Title": "Username length 2",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Username = ab",
+    "Expected Result": "Registration blocked due to username length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-3",
+    "Title": "Username length 3",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Username = abc",
+    "Expected Result": "Registration succeeds",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-4",
+    "Title": "Username length 4",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Username = abcd",
+    "Expected Result": "Registration succeeds",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-5",
+    "Title": "Username length 19",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Username = abcdefghijklmnopqrs",
+    "Expected Result": "Registration succeeds",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-6",
+    "Title": "Username length 20",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Username = abcdefghijklmnopqrst",
+    "Expected Result": "Registration succeeds",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-7",
+    "Title": "Username length 21",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Username = abcdefghijklmnopqrstu",
+    "Expected Result": "Registration blocked due to username length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-8",
+    "Title": "Username length 0",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Username = empty",
+    "Expected Result": "Registration blocked due to username length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-9",
+    "Title": "Missing @",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Email = alex.example.com",
+    "Expected Result": "Registration blocked due to email format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-10",
+    "Title": "Missing local part",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Email = @example.com",
+    "Expected Result": "Registration blocked due to email format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-11",
+    "Title": "Missing domain",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Email = alex@",
+    "Expected Result": "Registration blocked due to email format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-12",
+    "Title": "Empty passwords",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Both passwords empty",
+    "Expected Result": "Registration blocked due to missing password",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-13",
+    "Title": "Missing confirmation",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Confirmation empty",
+    "Expected Result": "Registration blocked due to password mismatch",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-14",
+    "Title": "Case mismatch",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Confirmation = river!482Maple",
+    "Expected Result": "Registration blocked due to password mismatch",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-15",
+    "Title": "Terms declined",
+    "Preconditions": "Fresh form, unused data",
+    "Test Steps": "Enter baseline, apply change and submit",
+    "Test Data": "alexqa, alex@example.com, River!482Maple in both password fields, terms accepted. Terms unchecked",
+    "Expected Result": "Registration blocked due to unaccepted terms",
+    "Priority": "High"
+  }
+]

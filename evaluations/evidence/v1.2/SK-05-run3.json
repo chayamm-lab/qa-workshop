@@ -1,0 +1,218 @@
+[
+  {
+    "Test Case ID": "REG-01",
+    "Title": "Username length 2",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "aa",
+    "Expected Result": "Fails length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-02",
+    "Title": "Username length 3",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "aaa",
+    "Expected Result": "Passes length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-03",
+    "Title": "Username length 4",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "aaaa",
+    "Expected Result": "Passes length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-04",
+    "Title": "Username length 19",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "aaaaaaaaaaaaaaaaaaa",
+    "Expected Result": "Passes length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-05",
+    "Title": "Username length 20",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "aaaaaaaaaaaaaaaaaaaa",
+    "Expected Result": "Passes length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-06",
+    "Title": "Username length 21",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "aaaaaaaaaaaaaaaaaaaaa",
+    "Expected Result": "Fails length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-07",
+    "Title": "Standard email",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "alex@example.com",
+    "Expected Result": "Passes format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-08",
+    "Title": "Missing @",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "alex.example.com",
+    "Expected Result": "Fails format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-09",
+    "Title": "Missing local part",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "@example.com",
+    "Expected Result": "Fails format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-10",
+    "Title": "Missing domain",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "alex@",
+    "Expected Result": "Fails format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-11",
+    "Title": "Password length 7",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Both: Abcdef1",
+    "Expected Result": "Fails minimum only",
+    "Priority": "Critical"
+  },
+  {
+    "Test Case ID": "REG-12",
+    "Title": "Password length 8",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Both: Abcdef12",
+    "Expected Result": "Fails minimum only",
+    "Priority": "Critical"
+  },
+  {
+    "Test Case ID": "REG-13",
+    "Title": "Password length 9",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Both: Abcdef123",
+    "Expected Result": "Fails both limits",
+    "Priority": "Critical"
+  },
+  {
+    "Test Case ID": "REG-14",
+    "Title": "Password length 11",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Both: Abcdef1234!",
+    "Expected Result": "Fails both limits",
+    "Priority": "Critical"
+  },
+  {
+    "Test Case ID": "REG-15",
+    "Title": "Password length 12",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Both: Abcdef1234!X",
+    "Expected Result": "Fails maximum only",
+    "Priority": "Critical"
+  },
+  {
+    "Test Case ID": "REG-16",
+    "Title": "Password length 13",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Both: Abcdef1234!XY",
+    "Expected Result": "Fails maximum only",
+    "Priority": "Critical"
+  },
+  {
+    "Test Case ID": "REG-17",
+    "Title": "Matching confirmation",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Keep defaults",
+    "Expected Result": "Passes match",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-18",
+    "Title": "Different confirmation",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Confirm: Abcdef1234!Y",
+    "Expected Result": "Fails match",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-19",
+    "Title": "Terms accepted",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Keep defaults",
+    "Expected Result": "Passes consent",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-20",
+    "Title": "Terms declined",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Uncheck Terms",
+    "Expected Result": "Consent fails. Registration blocked.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-21",
+    "Title": "Username blank",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Clear Username",
+    "Expected Result": "Pending required-field clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-22",
+    "Title": "Email blank",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Clear Email",
+    "Expected Result": "Pending required-field clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-23",
+    "Title": "Password and confirmation blank",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Clear Password and confirmation",
+    "Expected Result": "Pending required-field clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-24",
+    "Title": "Confirmation blank",
+    "Preconditions": "Fresh registration form. Use alex, alex@example.com, Abcdef1234!X in both password fields, Terms accepted.",
+    "Test Steps": "Apply the listed changes, submit and check the indicated rule independently.",
+    "Test Data": "Clear Confirmation",
+    "Expected Result": "Pending required-field clarification",
+    "Priority": "Medium"
+  }
+]

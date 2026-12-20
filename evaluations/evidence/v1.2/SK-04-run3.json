@@ -1,0 +1,92 @@
+[
+  {
+    "Test Case ID": "EM-01",
+    "Title": "Standard address",
+    "Preconditions": "Fresh form with other required fields valid.",
+    "Test Steps": "Enter the test data in Email and trigger validation.",
+    "Test Data": "alex@example.com",
+    "Expected Result": "Pass format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-02",
+    "Title": "Subdomain",
+    "Preconditions": "Fresh form with other required fields valid.",
+    "Test Steps": "Enter the test data in Email and trigger validation.",
+    "Test Data": "alex@mail.example.com",
+    "Expected Result": "Pass format validation",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "EM-03",
+    "Title": "Plus tag",
+    "Preconditions": "Fresh form with other required fields valid.",
+    "Test Steps": "Enter the test data in Email and trigger validation.",
+    "Test Data": "alex+qa@example.com",
+    "Expected Result": "Pass format validation",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "EM-04",
+    "Title": "Missing @",
+    "Preconditions": "Fresh form with other required fields valid.",
+    "Test Steps": "Enter the test data in Email and trigger validation.",
+    "Test Data": "alex.example.com",
+    "Expected Result": "Fail format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-05",
+    "Title": "Multiple @ signs",
+    "Preconditions": "Fresh form with other required fields valid.",
+    "Test Steps": "Enter the test data in Email and trigger validation.",
+    "Test Data": "alex@@example.com",
+    "Expected Result": "Fail format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-06",
+    "Title": "Missing local part",
+    "Preconditions": "Fresh form with other required fields valid.",
+    "Test Steps": "Enter the test data in Email and trigger validation.",
+    "Test Data": "@example.com",
+    "Expected Result": "Fail format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-07",
+    "Title": "Missing domain",
+    "Preconditions": "Fresh form with other required fields valid.",
+    "Test Steps": "Enter the test data in Email and trigger validation.",
+    "Test Data": "alex@",
+    "Expected Result": "Fail format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-08",
+    "Title": "Unquoted internal space",
+    "Preconditions": "Fresh form with other required fields valid.",
+    "Test Steps": "Enter the test data in Email and trigger validation.",
+    "Test Data": "al ex@example.com",
+    "Expected Result": "Fail format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-09",
+    "Title": "Empty domain label",
+    "Preconditions": "Fresh form with other required fields valid.",
+    "Test Steps": "Enter the test data in Email and trigger validation.",
+    "Test Data": "alex@example..com",
+    "Expected Result": "Fail format validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "EM-10",
+    "Title": "Empty field",
+    "Preconditions": "Fresh form with other required fields valid.",
+    "Test Steps": "Leave email blank and trigger validation.",
+    "Test Data": "(empty)",
+    "Expected Result": "Pending clarification",
+    "Priority": "Medium"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "Test Case ID": "REG-01",
+    "Title": "Valid registration",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Baseline",
+    "Expected Result": "Pass all five checks",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-02",
+    "Title": "Username of 2 characters",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Username = ab",
+    "Expected Result": "Block for username length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-03",
+    "Title": "Username of 3 characters",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Username = abc",
+    "Expected Result": "Pass all five checks",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-04",
+    "Title": "Username of 4 characters",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Username = abcd",
+    "Expected Result": "Pass all five checks",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-05",
+    "Title": "Username of 19 characters",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Username = abcdefghijklmnopqrs",
+    "Expected Result": "Pass all five checks",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-06",
+    "Title": "Username of 20 characters",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Username = abcdefghijklmnopqrst",
+    "Expected Result": "Pass all five checks",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-07",
+    "Title": "Username of 21 characters",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Username = abcdefghijklmnopqrstu",
+    "Expected Result": "Block for username length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-08",
+    "Title": "Missing @",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Email = alex.example.com",
+    "Expected Result": "Block for email format",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-09",
+    "Title": "Missing local part",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Email = @example.com",
+    "Expected Result": "Block for email format",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-10",
+    "Title": "Missing domain",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Email = alex@",
+    "Expected Result": "Block for email format",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-11",
+    "Title": "Password omitted",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Both password fields empty",
+    "Expected Result": "Block for required password",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-12",
+    "Title": "Confirmation differs",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Confirm Password = River7!Pines",
+    "Expected Result": "Block for mismatch",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-13",
+    "Title": "Confirmation omitted",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Confirm Password empty",
+    "Expected Result": "Block for mismatch",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-14",
+    "Title": "Terms declined",
+    "Preconditions": "Fresh registration form, unused test details",
+    "Test Steps": "Enter the listed data and submit registration.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River7!Pine, Terms checked. Override: Terms unchecked",
+    "Expected Result": "Block for missing acceptance",
+    "Priority": "High"
+  }
+]

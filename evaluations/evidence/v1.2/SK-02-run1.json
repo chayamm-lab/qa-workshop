@@ -1,0 +1,146 @@
+[
+  {
+    "Test Case ID": "REG-01",
+    "Title": "Valid registration",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Use defaults",
+    "Expected Result": "Pass the stated validations",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-02",
+    "Title": "2-character username",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Username = ab",
+    "Expected Result": "Block registration. Reject username.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-03",
+    "Title": "3-character username",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Username = abc",
+    "Expected Result": "Pass the stated validations",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-04",
+    "Title": "4-character username",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Username = abcd",
+    "Expected Result": "Pass the stated validations",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-05",
+    "Title": "19-character username",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Username = abcdefghijklmnopqrs",
+    "Expected Result": "Pass the stated validations",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-06",
+    "Title": "20-character username",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Username = abcdefghijklmnopqrst",
+    "Expected Result": "Pass the stated validations",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-07",
+    "Title": "21-character username",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Username = abcdefghijklmnopqrstu",
+    "Expected Result": "Block registration. Reject username.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-08",
+    "Title": "Blank username",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Clear Username",
+    "Expected Result": "Pending clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-09",
+    "Title": "Missing @",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Email = alex.example.com",
+    "Expected Result": "Block registration. Reject email.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-10",
+    "Title": "Missing local part",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Email = @example.com",
+    "Expected Result": "Block registration. Reject email.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-11",
+    "Title": "Missing domain",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Email = alex@",
+    "Expected Result": "Block registration. Reject email.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-12",
+    "Title": "Blank email",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Clear Email",
+    "Expected Result": "Pending clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-13",
+    "Title": "Missing password",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Clear both password fields",
+    "Expected Result": "Block registration. Reject missing Password.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-14",
+    "Title": "Different passwords",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Confirm Password = River!4827Q",
+    "Expected Result": "Block registration. Reject mismatch.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-15",
+    "Title": "Blank confirmation",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Clear Confirm Password",
+    "Expected Result": "Pending clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-16",
+    "Title": "Terms declined",
+    "Preconditions": "Fresh registration form and unused test data.",
+    "Test Steps": "Fill defaults, apply indicated change and submit.",
+    "Test Data": "Username = alexqa, Email = alex@example.com, Password and Confirm Password = River!4827Z, Terms accepted. Uncheck Terms and Conditions",
+    "Expected Result": "Block registration. Reject unaccepted terms.",
+    "Priority": "High"
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "Test Case ID": "PW-01",
+    "Title": "Below minimum",
+    "Preconditions": "Form ready",
+    "Test Steps": "Enter value and submit",
+    "Test Data": "Abcdef1 (7)",
+    "Expected Result": "Reject",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-02",
+    "Title": "Minimum length",
+    "Preconditions": "Form ready",
+    "Test Steps": "Enter value and submit",
+    "Test Data": "Abcdefg1 (8)",
+    "Expected Result": "Accept",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-03",
+    "Title": "Just above minimum",
+    "Preconditions": "Form ready",
+    "Test Steps": "Enter value and submit",
+    "Test Data": "Abcdefgh1 (9)",
+    "Expected Result": "Accept",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "PW-04",
+    "Title": "Just below maximum",
+    "Preconditions": "Form ready",
+    "Test Steps": "Enter value and submit",
+    "Test Data": "Abcdefghijklmn1 (15)",
+    "Expected Result": "Accept",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "PW-05",
+    "Title": "Maximum length",
+    "Preconditions": "Form ready",
+    "Test Steps": "Enter value and submit",
+    "Test Data": "Abcdefghijklmno1 (16)",
+    "Expected Result": "Accept",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-06",
+    "Title": "Above maximum",
+    "Preconditions": "Form ready",
+    "Test Steps": "Enter value and submit",
+    "Test Data": "Abcdefghijklmnop1 (17)",
+    "Expected Result": "Reject",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-07",
+    "Title": "Missing uppercase",
+    "Preconditions": "Form ready",
+    "Test Steps": "Enter value and submit",
+    "Test Data": "abcdefg1 (8)",
+    "Expected Result": "Reject",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-08",
+    "Title": "Missing digit",
+    "Preconditions": "Form ready",
+    "Test Steps": "Enter value and submit",
+    "Test Data": "Abcdefgh (8)",
+    "Expected Result": "Reject",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-09",
+    "Title": "Missing both",
+    "Preconditions": "Form ready",
+    "Test Steps": "Enter value and submit",
+    "Test Data": "abcdefgh (8)",
+    "Expected Result": "Reject",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "PW-10",
+    "Title": "No lowercase or symbols",
+    "Preconditions": "Form ready",
+    "Test Steps": "Enter value and submit",
+    "Test Data": "1234567A (8)",
+    "Expected Result": "Accept",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-11",
+    "Title": "Empty field",
+    "Preconditions": "Form ready",
+    "Test Steps": "Leave blank and submit",
+    "Test Data": "Empty (0)",
+    "Expected Result": "Pending clarification",
+    "Priority": "Medium"
+  }
+]

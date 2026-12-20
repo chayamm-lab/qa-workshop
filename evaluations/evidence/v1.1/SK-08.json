@@ -1,0 +1,47 @@
+[
+  {
+    "Test Case ID": "TC-01",
+    "Title": "Missing email",
+    "Preconditions": "Fresh login form",
+    "Test Steps": "Enter the data and submit.",
+    "Test Data": "Empty / Abcdef12",
+    "Expected Result": "Reject missing email.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "TC-02",
+    "Title": "Empty password",
+    "Preconditions": "Fresh login form",
+    "Test Steps": "Enter the data and submit.",
+    "Test Data": "qa@example.com / Empty",
+    "Expected Result": "Reject short password.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "TC-03",
+    "Title": "7-character password",
+    "Preconditions": "Fresh login form",
+    "Test Steps": "Enter the data and submit.",
+    "Test Data": "qa@example.com / Abcdef1",
+    "Expected Result": "Reject short password.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "TC-04",
+    "Title": "8-character password",
+    "Preconditions": "Fresh login form",
+    "Test Steps": "Enter the data and submit.",
+    "Test Data": "qa@example.com / Abcdef12",
+    "Expected Result": "Pass both documented checks.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "TC-05",
+    "Title": "9-character password",
+    "Preconditions": "Fresh login form",
+    "Test Steps": "Enter the data and submit.",
+    "Test Data": "qa@example.com / Abcdef123",
+    "Expected Result": "Pass both documented checks.",
+    "Priority": "Medium"
+  }
+]

@@ -1,0 +1,209 @@
+[
+    {
+        "Test Case ID":  "REG-01",
+        "Title":  "Valid registration",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@example.com, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Registration succeeds",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-02",
+        "Title":  "Username length 2",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=ab, Email=alex@example.com, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Registration blocked by Username length",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-03",
+        "Title":  "Username length 3",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=abc, Email=alex@example.com, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Registration succeeds",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-04",
+        "Title":  "Username length 4",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=abcd, Email=alex@example.com, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Registration succeeds",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "REG-05",
+        "Title":  "Username length 19",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=abcdefghijklmnopqrs, Email=alex@example.com, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Registration succeeds",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "REG-06",
+        "Title":  "Username length 20",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=abcdefghijklmnopqrst, Email=alex@example.com, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Registration succeeds",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-07",
+        "Title":  "Username length 21",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=abcdefghijklmnopqrstu, Email=alex@example.com, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Registration blocked by Username length",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-08",
+        "Title":  "Password length 7",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@example.com, Password=Test123, Confirm Password=Test123, Terms=Accepted",
+        "Expected Result":  "Registration blocked by Password length",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-09",
+        "Title":  "Password length 8",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@example.com, Password=Test1234, Confirm Password=Test1234, Terms=Accepted",
+        "Expected Result":  "Registration succeeds",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-10",
+        "Title":  "Password length 9",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@example.com, Password=Test12345, Confirm Password=Test12345, Terms=Accepted",
+        "Expected Result":  "Registration succeeds",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "REG-11",
+        "Title":  "Password length 19",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@example.com, Password=Test123456789012345, Confirm Password=Test123456789012345, Terms=Accepted",
+        "Expected Result":  "Registration succeeds",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "REG-12",
+        "Title":  "Password length 20",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@example.com, Password=Test1234567890123456, Confirm Password=Test1234567890123456, Terms=Accepted",
+        "Expected Result":  "Registration succeeds",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-13",
+        "Title":  "Password length 21",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@example.com, Password=Test12345678901234567, Confirm Password=Test12345678901234567, Terms=Accepted",
+        "Expected Result":  "Registration blocked by Password length",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-14",
+        "Title":  "Invalid email format",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex.example.com, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Registration blocked by email format",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-15",
+        "Title":  "Invalid email format",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=@example.com, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Registration blocked by email format",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-16",
+        "Title":  "Invalid email format",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Registration blocked by email format",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-17",
+        "Title":  "Invalid email format",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@@example.com, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Registration blocked by email format",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-18",
+        "Title":  "Confirmation differs",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@example.com, Password=Test1234Ab, Confirm Password=Test1234Ac, Terms=Accepted",
+        "Expected Result":  "Registration blocked by mismatch",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-19",
+        "Title":  "Terms declined",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@example.com, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Unchecked",
+        "Expected Result":  "Registration blocked by missing acceptance",
+        "Priority":  "High"
+    },
+    {
+        "Test Case ID":  "REG-20",
+        "Title":  "Username blank",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=[blank], Email=alex@example.com, Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Pending clarification of required fields",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "REG-21",
+        "Title":  "Email blank",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=[blank], Password=Test1234Ab, Confirm Password=Test1234Ab, Terms=Accepted",
+        "Expected Result":  "Pending clarification of required fields",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "REG-22",
+        "Title":  "Confirm Password blank",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@example.com, Password=Test1234Ab, Confirm Password=[blank], Terms=Accepted",
+        "Expected Result":  "Pending clarification of required fields",
+        "Priority":  "Medium"
+    },
+    {
+        "Test Case ID":  "REG-23",
+        "Title":  "Both password fields blank",
+        "Preconditions":  "Fresh registration form and unused account details",
+        "Test Steps":  "Enter the data and attempt registration",
+        "Test Data":  "Username=tester01, Email=alex@example.com, Password=[blank], Confirm Password=[blank], Terms=Accepted",
+        "Expected Result":  "Pending clarification of required fields",
+        "Priority":  "Medium"
+    }
+]

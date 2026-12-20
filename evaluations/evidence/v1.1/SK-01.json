@@ -1,0 +1,191 @@
+[
+  {
+    "Test Case ID": "REG-01",
+    "Title": "Valid registration",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: None",
+    "Expected Result": "Registration passes validation.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-02",
+    "Title": "Username length 2",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Username = ab",
+    "Expected Result": "Block registration. Username outside 3?20 characters.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-03",
+    "Title": "Username length 3",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Username = abc",
+    "Expected Result": "Registration passes validation.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-04",
+    "Title": "Username length 4",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Username = abcd",
+    "Expected Result": "Registration passes validation.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-05",
+    "Title": "Username length 19",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Username = abcdefghijklmnopqrs",
+    "Expected Result": "Registration passes validation.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-06",
+    "Title": "Username length 20",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Username = abcdefghijklmnopqrst",
+    "Expected Result": "Registration passes validation.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-07",
+    "Title": "Username length 21",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Username = abcdefghijklmnopqrstu",
+    "Expected Result": "Block registration. Username outside 3?20 characters.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-08",
+    "Title": "Password length 7",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Both password fields = Ab1!234",
+    "Expected Result": "Block registration. Password outside 8?20 characters.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-09",
+    "Title": "Password length 8",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Both password fields = Ab1!2345",
+    "Expected Result": "Registration passes validation.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-10",
+    "Title": "Password length 9",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Both password fields = Ab1!23456",
+    "Expected Result": "Registration passes validation.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-11",
+    "Title": "Password length 19",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Both password fields = Ab1!234567890123456",
+    "Expected Result": "Registration passes validation.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-12",
+    "Title": "Password length 20",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Both password fields = Ab1!2345678901234567",
+    "Expected Result": "Registration passes validation.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-13",
+    "Title": "Password length 21",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Both password fields = Ab1!23456789012345678",
+    "Expected Result": "Block registration. Password outside 8?20 characters.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-14",
+    "Title": "Missing @",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Email = qa.example.com",
+    "Expected Result": "Block registration. Invalid email.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-15",
+    "Title": "Missing local part",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Email = @example.com",
+    "Expected Result": "Block registration. Invalid email.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-16",
+    "Title": "Missing domain",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Email = qa@",
+    "Expected Result": "Block registration. Invalid email.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-17",
+    "Title": "Space in email",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Email = q a@example.com",
+    "Expected Result": "Block registration. Invalid email.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-18",
+    "Title": "Empty email",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Email = blank",
+    "Expected Result": "Block registration. Invalid email.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-19",
+    "Title": "Different confirmation",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Confirm Password = Test1235!",
+    "Expected Result": "Block registration. Passwords differ.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-20",
+    "Title": "Empty confirmation",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Leave Confirm Password blank",
+    "Expected Result": "Block registration. Passwords differ.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-21",
+    "Title": "Terms declined",
+    "Preconditions": "Fresh registration form with unused account details",
+    "Test Steps": "Enter the baseline data, apply the listed changes, then submit.",
+    "Test Data": "Baseline: tester01, qa@example.com, Test1234! in both password fields, Terms accepted. Changes: Uncheck Terms",
+    "Expected Result": "Block registration. Terms acceptance required.",
+    "Priority": "High"
+  }
+]

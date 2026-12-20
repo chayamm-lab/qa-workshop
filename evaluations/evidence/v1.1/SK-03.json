@@ -1,0 +1,38 @@
+[
+  {
+    "Test Case ID": "PW-01",
+    "Title": "One character",
+    "Preconditions": "Fresh form, password blank, other fields valid",
+    "Test Steps": "Enter test data and trigger validation.",
+    "Test Data": "A",
+    "Expected Result": "Fails the minimum-length check.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "PW-02",
+    "Title": "Just below minimum (7)",
+    "Preconditions": "Fresh form, password blank, other fields valid",
+    "Test Steps": "Enter test data and trigger validation.",
+    "Test Data": "Abcde1!",
+    "Expected Result": "Fails the minimum-length check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-03",
+    "Title": "Exact minimum (8)",
+    "Preconditions": "Fresh form, password blank, other fields valid",
+    "Test Steps": "Enter test data and trigger validation.",
+    "Test Data": "Abcde1!2",
+    "Expected Result": "Passes the minimum-length check.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "PW-04",
+    "Title": "Just above minimum (9)",
+    "Preconditions": "Fresh form, password blank, other fields valid",
+    "Test Steps": "Enter test data and trigger validation.",
+    "Test Data": "Abcde1!23",
+    "Expected Result": "Passes the minimum-length check.",
+    "Priority": "High"
+  }
+]

@@ -1,0 +1,155 @@
+[
+  {
+    "Test Case ID": "REG-01",
+    "Title": "Valid registration",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Baseline",
+    "Expected Result": "Pass registration validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-02",
+    "Title": "2-character username",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Username = ab",
+    "Expected Result": "Block: username length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-03",
+    "Title": "3-character username",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Username = abc",
+    "Expected Result": "Pass registration validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-04",
+    "Title": "4-character username",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Username = abcd",
+    "Expected Result": "Pass registration validation",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-05",
+    "Title": "19-character username",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Username = abcdefghijklmnopqrs",
+    "Expected Result": "Pass registration validation",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-06",
+    "Title": "20-character username",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Username = abcdefghijklmnopqrst",
+    "Expected Result": "Pass registration validation",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-07",
+    "Title": "21-character username",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Username = abcdefghijklmnopqrstu",
+    "Expected Result": "Block: username length",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-08",
+    "Title": "Invalid email",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Email = alex.example.com",
+    "Expected Result": "Block: invalid email",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-09",
+    "Title": "Invalid email",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Email = @example.com",
+    "Expected Result": "Block: invalid email",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-10",
+    "Title": "Invalid email",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Email = alex@",
+    "Expected Result": "Block: invalid email",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-11",
+    "Title": "Invalid email",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Email = alex@@example.com",
+    "Expected Result": "Block: invalid email",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-12",
+    "Title": "Missing password",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Clear both password fields",
+    "Expected Result": "Block: password required",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-13",
+    "Title": "Password mismatch",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Confirm Password = River!483B",
+    "Expected Result": "Block: mismatch",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-14",
+    "Title": "Terms declined",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Uncheck Terms and Conditions",
+    "Expected Result": "Block: terms required",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-15",
+    "Title": "Blank Username",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Clear Username",
+    "Expected Result": "Pending clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-16",
+    "Title": "Blank Email",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Clear Email",
+    "Expected Result": "Pending clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-17",
+    "Title": "Blank Confirm Password",
+    "Preconditions": "Fresh form with unused baseline data",
+    "Test Steps": "Enter baseline, apply listed change, submit.",
+    "Test Data": "Baseline: alex7, alex@example.com, River!483A in both password fields, terms checked. Change: Clear Confirm Password",
+    "Expected Result": "Pending clarification",
+    "Priority": "Medium"
+  }
+]

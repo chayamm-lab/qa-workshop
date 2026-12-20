@@ -1,0 +1,227 @@
+[
+  {
+    "Test Case ID": "REG-01",
+    "Title": "Username length 2",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set username and submit",
+    "Test Data": "ab",
+    "Expected Result": "Fail length check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-02",
+    "Title": "Username length 3",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set username and submit",
+    "Test Data": "abc",
+    "Expected Result": "Pass length check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-03",
+    "Title": "Username length 4",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set username and submit",
+    "Test Data": "abcd",
+    "Expected Result": "Pass length check",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-04",
+    "Title": "Username length 19",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set username and submit",
+    "Test Data": "abcdefghijklmnopqrs",
+    "Expected Result": "Pass length check",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-05",
+    "Title": "Username length 20",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set username and submit",
+    "Test Data": "abcdefghijklmnopqrst",
+    "Expected Result": "Pass length check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-06",
+    "Title": "Username length 21",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set username and submit",
+    "Test Data": "abcdefghijklmnopqrstu",
+    "Expected Result": "Fail length check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-07",
+    "Title": "Email format",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set email and submit",
+    "Test Data": "qa@example.com",
+    "Expected Result": "Pass format check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-08",
+    "Title": "Email format",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set email and submit",
+    "Test Data": "qa.example.com",
+    "Expected Result": "Fail format check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-09",
+    "Title": "Email format",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set email and submit",
+    "Test Data": "@example.com",
+    "Expected Result": "Fail format check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-10",
+    "Title": "Email format",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set email and submit",
+    "Test Data": "qa@",
+    "Expected Result": "Fail format check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-11",
+    "Title": "Password length 7",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set both passwords and submit",
+    "Test Data": "Abcdef1",
+    "Expected Result": "Fail minimum only",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-12",
+    "Title": "Password length 8",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set both passwords and submit",
+    "Test Data": "Abcdef12",
+    "Expected Result": "Fail minimum only",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-13",
+    "Title": "Password length 9",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set both passwords and submit",
+    "Test Data": "Abcdef123",
+    "Expected Result": "Fail both limits",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-14",
+    "Title": "Password length 11",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set both passwords and submit",
+    "Test Data": "Abcdef12345",
+    "Expected Result": "Fail both limits",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-15",
+    "Title": "Password length 12",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set both passwords and submit",
+    "Test Data": "Abcdef123456",
+    "Expected Result": "Fail maximum only",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-16",
+    "Title": "Password length 13",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set both passwords and submit",
+    "Test Data": "Abcdef123456!",
+    "Expected Result": "Fail maximum only",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-17",
+    "Title": "Matching passwords",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set both passwords and submit",
+    "Test Data": "Abcdef123456 twice",
+    "Expected Result": "Pass match check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-18",
+    "Title": "Different passwords",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set both passwords and submit",
+    "Test Data": "Abcdef123456 / Abcdef123457",
+    "Expected Result": "Fail match check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-19",
+    "Title": "Terms and Conditions",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set checkbox and submit",
+    "Test Data": "Checked",
+    "Expected Result": "Pass consent check",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-20",
+    "Title": "Terms and Conditions",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Set checkbox and submit",
+    "Test Data": "Unchecked",
+    "Expected Result": "Block registration",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "REG-21",
+    "Title": "Blank Username",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Clear Username and submit",
+    "Test Data": "Empty",
+    "Expected Result": "Required status pending clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-22",
+    "Title": "Blank Email",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Clear Email and submit",
+    "Test Data": "Empty",
+    "Expected Result": "Required status pending clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-23",
+    "Title": "Blank Password",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Clear Password and submit",
+    "Test Data": "Empty",
+    "Expected Result": "Required status pending clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-24",
+    "Title": "Blank Confirm Password",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Clear Confirm Password and submit",
+    "Test Data": "Empty",
+    "Expected Result": "Required status pending clarification",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "REG-25",
+    "Title": "Successful registration",
+    "Preconditions": "Registration form open",
+    "Test Steps": "Complete form and submit",
+    "Test Data": "All valid values",
+    "Expected Result": "Blocked pending corrected password limits",
+    "Priority": "High"
+  }
+]
